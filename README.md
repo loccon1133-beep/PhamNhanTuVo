@@ -1,3 +1,3 @@
 # Phàm Nhân Tu Võ
 
-Addon Minecraft Bedrock 1.26. Bản mới nhất nằm trong thư mục v1.99.679 (mcaddon đầy đủ, hoặc B/R riêng dạng mcpack).
+Addon Minecraft Bedrock 1.26. Bản mới nhất nằm trong thư mục v1.99.680 (mcaddon đầy đủ, hoặc B/R riêng dạng mcpack).
